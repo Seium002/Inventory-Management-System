@@ -1,0 +1,11 @@
+Invoice No: 303
+Customer Name: Samir
+Date: 2025-11-13
+Contact: 01710000032
+--------------------------------
+Product: Salmon
+Price: 2000
+Amount: 1
+--------------------------------
+Total: 2000.0
+Thank you for shopping with us!

@@ -1,0 +1,9 @@
+Invoice No: 203
+Supplier Name: Abdullah
+Date: 12-10-2025
+Contact: 01710000022
+--------------------------------
+Items Supplied: Salmon
+Total Amount: 2000
+--------------------------------
+Thank you for your supply!

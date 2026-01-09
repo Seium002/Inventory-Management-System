@@ -1,0 +1,11 @@
+Invoice No: 302
+Customer Name: Kiyab
+Date: 2025-11-10
+Contact: 01710000030
+--------------------------------
+Product: Mutton
+Price: 1000
+Amount: 2
+--------------------------------
+Total: 2000.0
+Thank you for shopping with us!

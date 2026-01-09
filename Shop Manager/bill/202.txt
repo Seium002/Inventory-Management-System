@@ -1,0 +1,9 @@
+Invoice No: 202
+Supplier Name: Shafi
+Date: 17-08-2025
+Contact: 01710000021
+--------------------------------
+Items Supplied: Mutton
+Total Amount: 2500
+--------------------------------
+Thank you for your supply!

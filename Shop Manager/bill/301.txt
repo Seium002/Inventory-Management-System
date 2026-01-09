@@ -1,0 +1,11 @@
+Invoice No: 301
+Customer Name: Mahian
+Date: 2025-11-09
+Contact: 01710000031
+--------------------------------
+Product: Egg
+Price: 50
+Amount: 5
+--------------------------------
+Total: 250.0
+Thank you for shopping with us!

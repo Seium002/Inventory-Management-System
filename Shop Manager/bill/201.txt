@@ -1,0 +1,10 @@
+Invoice No: 201
+Supplier Name: Sabbir
+Date: 11-08-2025
+Contact: 01710000020
+--------------------------------
+Items Supplied:
+  Egg
+Total Amount: 1000
+--------------------------------
+Thank you for your supply!
